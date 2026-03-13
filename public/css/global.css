@@ -1,0 +1,177 @@
+.topbar {
+  background: #1e1e2d;
+  border-radius: 0.7rem;
+  padding: 20px 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  margin: 0 !important;
+  color: #333;
+}
+html[data-bs-theme="dark"] .sidebar-wrapper .sidebar-header {
+  padding: 1rem 2rem 1rem;
+  margin-top: calc(4 * .6rem);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.sidebar-header h1 {
+  padding: 0 !important;
+  word-wrap: break-word !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  font-size: 26px !important;
+}
+
+/* Sidebar font size */
+html[data-bs-theme="dark"] .sidebar-wrapper .menu {
+  padding: 0 .6rem !important;
+}
+
+html[data-bs-theme="dark"] .sidebar-wrapper .menu .sidebar-link {
+  font-size: 1.25rem !important;
+}
+
+html[data-bs-theme="dark"] .sidebar-wrapper .menu .sidebar-link i {
+  font-size: 1.35rem !important;
+}
+
+html[data-bs-theme="dark"] .sidebar-wrapper .menu .submenu .submenu-item a {
+  font-size: 1rem !important;
+  padding: 0.9rem 1rem !important;
+}
+
+html[data-bs-theme="dark"] .sidebar-wrapper .menu .submenu .submenu-item a i {
+  font-size: 1rem !important;
+  margin-right: 0.4rem;
+}
+html[data-bs-theme="dark"] .sidebar-wrapper .menu .submenu.submenu-open {
+  background-color: #151521 !important;
+  border-radius: 0 0 18px 18px;
+}
+html[data-bs-theme="dark"] .sidebar-item.has-sub .submenu {
+  height: auto !important;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding-left: calc(13px * 1.6);
+  transition: all 0.5s !important;
+  display: block !important;
+}
+
+html[data-bs-theme="dark"] .sidebar-item.has-sub .submenu.submenu-open {
+  max-height: 250px !important;
+  opacity: 1;
+}
+
+@-moz-document url-prefix() {
+  .dataTable-dropdown select.dataTable-selector.form-select {
+    -moz-appearance: none !important;
+    appearance: none !important;
+    color-scheme: light !important;
+    background-color: #e8e8f0 !important;
+    color: #000000 !important;
+    filter: invert(1) hue-rotate(180deg) !important;
+    border-color: #2b2b40 !important;
+  }
+
+  /* Saat diklik/focus, tetap invert */
+  .dataTable-dropdown select.dataTable-selector.form-select:focus,
+  .dataTable-dropdown select.dataTable-selector.form-select:active {
+    filter: invert(1) hue-rotate(180deg) !important;
+    outline: none !important;
+  }
+}
+
+.dataTable-dropdown select.dataTable-selector.form-select {
+  background-color: #1b1b29 !important;
+  color: #ffffff !important;
+  border-color: #2b2b40 !important;
+  -webkit-appearance: none;
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.5rem center !important;
+  background-size: 16px 12px !important;
+  padding-right: 2.5rem !important;
+}
+
+.dataTable-dropdown select.dataTable-selector.form-select option {
+  background-color: #1b1b29 !important;
+  color: #ffffff !important;
+}
+
+.dataTable-dropdown select.dataTable-selector.form-select:focus {
+  color: #ffffff !important;
+  background-color: #1b1b29 !important;
+  border-color: #5a67d8 !important;
+  outline: 0 !important;
+  box-shadow: 0 0 0 0.2rem rgba(90, 103, 216, 0.25) !important;
+}
+
+.dataTable-dropdown select.dataTable-selector.form-select option:hover {
+  background-color: #3a3a50 !important;
+}
+
+/* Chevron rotation */
+html[data-bs-theme="dark"] .sidebar-item.has-sub > .sidebar-link:after {
+  transition: transform 0.3s ease !important;
+  transform-origin: center !important;
+  line-height: 0;
+  position: absolute;
+  color: #ccc;
+  right: 15px;
+  top: 20px;
+  display: block;
+}
+
+html[data-bs-theme="dark"]
+  .sidebar-item.has-sub.submenu-active
+  > .sidebar-link:after {
+  transform: rotate(180deg) !important;
+}
+html[data-bs-theme="dark"] .sidebar-item.has-sub.submenu-active {
+  background: #282839 !important;
+  border-radius: 18px;
+}
+html[data-bs-theme="dark"] .sidebar-item.has-sub.submenu-active .sidebar-link {
+  border-radius: 18px 18px 0 0;
+}
+
+html[data-bs-theme="dark"] .stats-icon.orange {
+  background-color: #fd7e14 !important;
+}
+html[data-bs-theme="dark"] .stats-icon.green {
+  background-color: #20c997 !important;
+}
+
+html[data-bs-theme="dark"]
+  input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+html[data-bs-theme="dark"]
+  .sidebar-wrapper
+  .menu
+  .submenu
+  .submenu-item.active
+  a {
+  color: #435ebe !important;
+}
+
+.stats-icon.pink {
+  background-color: #e83e8c !important;
+}
+/* Remove ::after from dataTable top/bottom */
+.dataTable-top::after,
+.dataTable-bottom::after {
+  display: none !important;
+  content: none !important;
+}
